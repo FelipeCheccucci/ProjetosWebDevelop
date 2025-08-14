@@ -1,0 +1,123 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(to bottom, #0077b6, rgb(1, 9, 44));
+}
+
+.banner_principal{
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 400px;   
+    padding-top: 1px; 
+}
+
+h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 50px;
+    color: white;
+    text-shadow: black 1px 1px 2px;
+    text-align: center;
+    padding-top:60px;
+    padding-bottom: 40px;
+}
+
+.slogan {
+    color: white;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.473), rgba(0, 0, 0, 0.219));
+    text-align: center;
+    width: 380px;
+    margin: 0 auto;
+    padding: 12px;
+    border-radius: 5px;
+}
+
+.menu {
+    text-align: center;
+    margin: 10px 50px 0 0;
+}
+.menu li{
+    list-style: none;
+    display: inline-block;
+}
+
+.menu a{
+    background-color: rgba(193, 190, 190, 0.50);
+    padding: 16px;
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    border: white 1px solid;
+    margin: 5px;;
+}
+
+.menu a:hover {
+    background-color: #05040459;
+    border: none;
+}
+
+.título_posts {
+    background: linear-gradient(to right, black, rgba(0, 0, 0, 0.295));
+    border: none;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    text-transform: lowercase;
+    margin-top: 40px;
+    margin-bottom: 0px;
+    font-family: Helvetica, sans-serif;
+    font-weight: lighter;
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    padding: 9px;
+   
+}
+
+section {
+    margin: auto;
+    width: 90%;
+    max-width: 860px;
+    
+}
+
+article {
+    background-color: white;
+    padding: 16px;
+    margin-bottom: 32px;
+    margin-top: 15px;
+    border-radius: 10px;
+}
+
+h2 {
+    background-color: #eee;
+    border-bottom: 2px solid #ccc;
+    padding-left: 10px;
+    margin-top: 0px
+   
+}
+
+p {
+    padding: 10px;
+}
+
+a.link {
+    background-color: lightgrey;
+    display: inline-block;
+    padding: 10px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: black;
+}
+
+.link:hover {
+    background-color:#050404;
+    color: white;
+}
+
+footer {
+    color: white;
+    text-align: center;
+    padding: 30px;
+    text-shadow: 2px 2px 2px black;
+ 
+}
